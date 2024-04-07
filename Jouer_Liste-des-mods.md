@@ -14,4 +14,5 @@ Voici un tableau récapitulatif des mods qui ont été réalisés à l'aide de [
 
 |Mod|Auteur|Lien de téléchargement|Description|Version de BepInExPack-Lycans|Version de Lycans|
 |---|------|----------------------|-----------|----------------------------|----------------|
-|OptionLimitsBegone|Shepardeon|[Release Github](https://github.com/Shepardeon/LycansMod-OptionsLimitsBegone/releases/tag/2.1.0)|Augmente le nombre de rôle spéciaux qui peuvent être ajoutés par partie jusqu'à 5 par rôle|5.4.2202|0.11.1|
+|OptionLimitsBegone|Shepardeon|[Release Github](https://github.com/Shepardeon/LycansMod-OptionsLimitsBegone/releases)|Augmente le nombre de rôle spéciaux dans une partie|5.4.2202|0.11.1|
+|Cupidon|Shepardeon|[Release Github](https://github.com/Shepardeon/LycansMod-Cupidon/releases)|Ajoute les amoureux à Lycans|5.4.2202|0.11.1|
