@@ -1,5 +1,7 @@
 # Liste des mods
 
+Pour voir comment installer des mods, rendez vous sur [cette page](https://lycans-modding.github.io/LMWiki/Jouer/Installer-des-mods/).
+
 Cette page sert avant tout à recenser les mods en l'absence d'un manager de mods tel que R2Modman pour le moment.
 Si vous êtes moddeur et que vous souhaitez ajouter un lien vers votre mod, merci de renseigner les informations suivantes dans le tableau : 
 
