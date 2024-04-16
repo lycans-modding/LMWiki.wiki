@@ -7,7 +7,7 @@ Ces guides se veulent utiles aux développeurs de mods ainsi qu'aux joueurs qui 
 
 Vous êtes libres de contribuer comme bon vous semble à ce wiki communautaire, alors n'hésitez pas à le remplir !
 
-## Coment contribuer ?
+## Comment contribuer ?
 
 Il suffit d'avoir un compte sur GitHub pour contribuer au wiki.
 
