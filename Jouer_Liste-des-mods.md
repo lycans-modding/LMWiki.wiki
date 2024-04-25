@@ -1,6 +1,6 @@
 # Liste des mods
 
-**Note :** Les mods pour Lycans sont désormais disponibles sur [Thunderstore](https://thunderstore.io/c/lycans/) ! Cette page va donc progressivement disparaître au profit de Thunderstore.
+> :warning: **ATTENTION :** Les mods pour Lycans sont désormais disponibles sur [Thunderstore](https://thunderstore.io/c/lycans/) ! Cette page va donc progressivement disparaître au profit de Thunderstore.
 
 ---
 
