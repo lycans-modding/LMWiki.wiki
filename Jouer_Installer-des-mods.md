@@ -106,11 +106,14 @@ Vous souhaitez partager la liste de vos mods avec vos amis pour pouvoir jouer en
 
 ## Installation manuelle - Non recommandé
 
-Pour le moment, le seul moyen d'installer des mods est de procéder de manière manuelle. C'est loin d'être l'idéal, mais avec un peu d'intérêt de la part de la communauté, il sera à l'avenir possible d'être intégré à un mod manager tel que r2modman.
+Il est possible d'installer des mods manuellement, mais pour votre bien et celui des développeurs de mods, si vous ne savez pas ce que vous faites, il est fortement recommandé d'utiliser r2modman à la place !
 
-La plupart des mods devraient requérir [BepInEx](https://github.com/lycans-modding/BepInExPack-Lycans/releases/tag/5.4.2202) qui sert de mod loader pour fonctionner correctement. Nous allons voir comment l'installer sur Lycans et comment ajouter des mods tels que ceux disponibles sur [la page des mods](https://lycans-modding.github.io/LMWiki/Jouer/Liste-des-mods/).
+Les mods de Lycans dépendent de [BepInEx](https://github.com/lycans-modding/BepInExPack-Lycans/releases/tag/5.4.2202) qui sert de mod loader pour fonctionner correctement. Nous allons voir comment l'installer sur Lycans et comment ajouter des mods tels que ceux disponibles sur [la page des mods](https://lycans-modding.github.io/LMWiki/Jouer/Liste-des-mods/).
 
-### BepInEx
+### Pack BepInEx
+
+Pour plus de facilité sur une installation manuelle, il est possible de télécharger directement un BepInEx préconfiguré qui inclus également [HookGenPatcher](https://thunderstore.io/c/lycans/p/LycansModding/HookGenPatcher/)
+
 1. Rendez vous sur les [Release Github](https://github.com/lycans-modding/BepInExPack-Lycans/releases)
 2. Cliquez sur le lien "BepInExPack-[version].zip" dans le menu déroulant "Assets"
 3. Dans Steam, faites un clic droit sur Lycans puis "Gérer > Parcourir les fichiers locaux"
@@ -126,9 +129,14 @@ Lancez Lycans depuis Steam, si tout s'est bien passé, vous devriez voir une con
 
 ### Installer et mettre à jour des mods
 
-1. Rendez vous sur [la page des mods](https://lycans-modding.github.io/LMWiki/Jouer/Liste-des-mods/) pour télécharger ceux qui vous intéressent
+Certains mods nécessitent d'autres mods pour fonctionner correctement. Vous pouvez le voir sur la page du mods dans la section "This mod requires the following mods to function". Il vous faudra donc télécharger toutes les dépendance d'un mod pour que ce dernier fonctionne correctement. À l'exception de BepInEx et de HookGenPatcher qui sont inclus par défaut dans le pack BepInEx.
+
+![image](https://github.com/lycans-modding/LMWiki/assets/15271735/8edef301-2ca8-47b3-bcd3-643426be56f2)
+
+
+1. Rendez vous sur [la page Thunderstore de Lycans](https://thunderstore.io/c/lycans/) pour télécharger les mods qui vous intéressent (cliquez sur "Manual download"
 2. Rendez vous dans le dossier "steamapps\common\Lycans\BepInEx\plugins"
-3. Si le mod que vous avez téléchargé est un fichier .zip, vous pouvez extraire son contenu dans le dossier "plugins", s'il s'agit d'un fichier .dll, vous pouvez le déposer directement dans le dossier "plugins".
+3. Créez un dossier pour le mod avant d'extraire le contenu du fichier ZIP que vous avez téléchargé.
 
 L'opération est identique pour installer ou mettre à jour un mod.
 
